@@ -9,8 +9,9 @@ class Solution:
         def build(left,right):
             if left>right:
                 return None
-
-            mid=(left+right)//2
+            
+            # here it will consider mid as a root as it is sorted
+            mid=(left+right)//2 
 
             root=TreeNode(nums[mid])
 
