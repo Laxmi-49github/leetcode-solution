@@ -53,6 +53,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0128-longest-consecutive-sequence](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0704-binary-search) |
 ## Divide and Conquer
@@ -67,6 +68,7 @@
 | [0035-search-insert-position](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0704-binary-search](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0704-binary-search) |
 ## Hash Table
 |  |
