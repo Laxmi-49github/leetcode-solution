@@ -7,7 +7,7 @@ class Solution:
             return nums[0]
         if nums[n-1]!=nums[n-2]:
             return nums[n-1]
-        low=0
+        low=1
         high=n-2
         while low<=high:
             mid=(low+high)//2
