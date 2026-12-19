@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -67,6 +68,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -85,4 +87,8 @@
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0560-subarray-sum-equals-k) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
