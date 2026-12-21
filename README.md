@@ -58,6 +58,7 @@
 | [0540-single-element-in-a-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Divide and Conquer
 |  |
@@ -75,6 +76,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Hash Table
 |  |
