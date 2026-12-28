@@ -56,6 +56,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0128-longest-consecutive-sequence](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0162-find-peak-element) |
 | [0410-split-array-largest-sum](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0560-subarray-sum-equals-k) |
@@ -79,6 +80,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0162-find-peak-element](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0162-find-peak-element) |
 | [0410-split-array-largest-sum](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0704-binary-search) |
