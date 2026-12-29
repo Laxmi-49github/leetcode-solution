@@ -28,6 +28,7 @@
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0344-reverse-string) |
+| [1021-remove-outermost-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
 ## Tree
 |  |
 | ------- |
@@ -111,4 +112,12 @@
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0410-split-array-largest-sum) |
+## Stack
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
