@@ -29,6 +29,7 @@
 | ------- |
 | [0344-reverse-string](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Tree
 |  |
 | ------- |
@@ -116,8 +117,10 @@
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
