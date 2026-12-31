@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0069-sqrtx](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0069-sqrtx) |
 | [0509-fibonacci-number](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
@@ -27,6 +28,7 @@
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0344-reverse-string](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Laxmi-49github/leetcode-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -94,6 +96,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0128-longest-consecutive-sequence) |
 | [0560-subarray-sum-equals-k](https://github.com/Laxmi-49github/leetcode-solution/tree/master/0560-subarray-sum-equals-k) |
 ## Union-Find
